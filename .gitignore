@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Log files
+*.log
+auto_login.log
+campus_debug.log
+
+# Config (contains credentials)
+config.json
+
+# Windows
+Thumbs.db
+*.vbs.userprefs
